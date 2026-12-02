@@ -31,3 +31,19 @@ $$
 
 entangles the two Qbits. Each player then applies a one-Qbit strategy 𝑈(𝜃, 𝜙), the gate 𝐽† is applied, and the Qbits are measured. The payoff is the expected payoff over the four outcomes. At full entanglement (𝛾 = 𝜋/2) a new quantum strategy 𝑄 = 𝑈(0, 𝜋/2) appears. Both players choosing 𝑄 is an equilibrium with payoff (3, 3). The dilemma is resolved.
 
+| Pair (Alice, Bob) | Payoff |
+| --- | --- |  
+| (Q, Q) | (3, 3) |
+| (Q, D) | (5, 0) |
+| (D, Q) | (0, 5) |
+| (D, D) | (1, 1) |
+| (C, Q) | (1, 1) |
+
+## References
+
+- Benjamin, S. C., & Hayden, P. M. (2001). Comment on "Quantum games and quantum strategies." *Physical Review Letters*, 87(6), 069801.
+- Eisert, J., Wilkens, M., & Lewenstein, M. (1999). Quantum games and quantum strategies. *Physical Review Letters*, 83(15), 3077–3080.
+- Flood, M. M. (1958). Some experimental games. *Management Science*, 5(1), 5–26.
+- Nash, J. F. (1950). Equilibrium points in n-person games. *Proceedings of the National Academy of Sciences*, 36(1), 48–49.
+- Nielsen, M. A., & Chuang, I. L. (2010). *Quantum computation and quantum information* (10th anniversary ed.). Cambridge University Press.
+- von Neumann, J. (1928). Zur Theorie der Gesellschaftsspiele. *Mathematische Annalen*, 100, 295–320.
