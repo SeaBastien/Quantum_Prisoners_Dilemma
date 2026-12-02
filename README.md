@@ -11,8 +11,8 @@ Our goal is to test if the Eisert-Wilkens-Lewenstein (EWL) scheme holds against 
 The EWL scheme predicts that (Q, Q) is an equilibreum with a payoff of (3, 3), and choosing QD holds the payoff (5, 0).   
 
 <dl>
-    <dd>We will use an IBM quantum computer to test the numeric dichotomy between theory the EWL scheme and the simulated products.</dd>
-    <dd>This test will measure the prediction of</dd> 
+    <dd>We will use an IBM quantum computer to test the numeric dichotomy between theory (EWL scheme) and the simulated products (hardware tested).</dd>
+    <dd>This test will measure how close real Qbits come to the theory, noise level depolarization, and the error in γ where Q is no longer the best choice. </dd> 
 </dl>
 
 
