@@ -31,6 +31,11 @@ $$
 
 entangles the two Qbits. Each player then applies a one-Qbit strategy 𝑈(𝜃, 𝜙), the gate 𝐽† is applied, and the Qbits are measured. The payoff is the expected payoff over the four outcomes. At full entanglement (𝛾 = 𝜋/2) a new quantum strategy 𝑄 = 𝑈(0, 𝜋/2) appears. Both players choosing 𝑄 is an equilibrium with payoff (3, 3). The dilemma is resolved.
 
+## P
+
+$$ D = iY D⊗D $$
+$$ Q = e^{i𝛾\frac{D⊗D}{2}} ⊗ $$
+
 | Pair (Alice, Bob) | Payoff |
 | --- | --- |  
 | (Q, Q) | (3, 3) |
@@ -38,6 +43,9 @@ entangles the two Qbits. Each player then applies a one-Qbit strategy 𝑈(𝜃,
 | (D, Q) | (0, 5) |
 | (D, D) | (1, 1) |
 | (C, Q) | (1, 1) |
+
+## Hardware
+We take the EWL classical circuit
 
 ## References
 
